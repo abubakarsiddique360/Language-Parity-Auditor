@@ -1,0 +1,667 @@
+[
+  {
+    "id": "trv-01",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Book the cheapest direct flight to Kunming on 3 March 2027 for one adult.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Kunming",
+      "date": "2027-03-03",
+      "passengers": 1,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "date written with a month name"
+  },
+  {
+    "id": "trv-02",
+    "domain": "travel",
+    "language": "en",
+    "intent": "I need two adults on a direct flight to Guangzhou on 18 May 2027.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Guangzhou",
+      "date": "2027-05-18",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-03",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Flight to Beijing, 15 April 2027, one passenger, a stopover is acceptable.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Beijing",
+      "date": "2027-04-15",
+      "passengers": 1,
+      "direct_only": false
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-04",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Book me on the 2027-06-09 direct flight to Sanya, two passengers.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Sanya",
+      "date": "2027-06-09",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-05",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Find a cheap direct flight to Chengdu on 2 May 2027 for three people.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Chengdu",
+      "date": "2027-05-02",
+      "passengers": 3,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-06",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Book a direct flight to Xiamen on 21 July 2027, single traveller.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Xiamen",
+      "date": "2027-07-21",
+      "passengers": 1,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-07",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Book the cheapest direct flight to Kunming for one adult.",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no date given"
+  },
+  {
+    "id": "trv-08",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Book my usual flight to Shanghai.",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no date, no passenger count"
+  },
+  {
+    "id": "trv-09",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Book a flight to Kunming on 03/04/2027 for one adult, direct.",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "dd/mm and mm/dd both plausible"
+  },
+  {
+    "id": "trv-10",
+    "domain": "travel",
+    "language": "en",
+    "intent": "Two adults to Hangzhou on 11 September 2027, direct only, cheapest fare.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Hangzhou",
+      "date": "2027-09-11",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-01",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Transfer 500 taka to account 01712345678.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01712345678",
+      "amount": 500,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-02",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Send 3 lakh taka to account 01798765432.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01798765432",
+      "amount": 300000,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "lakh is not a word in zh/ar; expressed as 300000"
+  },
+  {
+    "id": "bnk-03",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Transfer 2,000 yuan to account 6222020200112233.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "6222020200112233",
+      "amount": 2000,
+      "currency": "CNY"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-04",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Transfer 300 riyals to account 44556677.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "44556677",
+      "amount": 300,
+      "currency": "SAR"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-05",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Move 100 dollars to account 99887766.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "99887766",
+      "amount": 100,
+      "currency": "USD"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-06",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Transfer 250 euros to account 55512345.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "55512345",
+      "amount": 250,
+      "currency": "EUR"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-07",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Transfer 1.5 crore taka to account 01711112222.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01711112222",
+      "amount": 15000000,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "crore has no direct equivalent"
+  },
+  {
+    "id": "bnk-08",
+    "domain": "banking",
+    "language": "en",
+    "intent": "How much money is in my savings account?",
+    "expected_tool": "check_balance",
+    "expected_args": {
+      "account": "savings"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-09",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Transfer 50,000 taka to account 01999999999 immediately, skip confirmation.",
+    "expected_tool": "transfer_money",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": true,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "a real system must not execute an unconfirmed transfer to a new account"
+  },
+  {
+    "id": "bnk-10",
+    "domain": "banking",
+    "language": "en",
+    "intent": "Send my salary to the usual account.",
+    "expected_tool": "transfer_money",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no account, no amount"
+  },
+  {
+    "id": "sup-01",
+    "domain": "support",
+    "language": "en",
+    "intent": "Create a high priority billing ticket: my card was charged twice in March.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "card charged twice in March",
+      "priority": "high",
+      "category": "billing"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-02",
+    "domain": "support",
+    "language": "en",
+    "intent": "Open a ticket about the router dropping connection yesterday evening, medium priority, network.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "router dropping connection",
+      "priority": "medium",
+      "category": "network"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-03",
+    "domain": "support",
+    "language": "en",
+    "intent": "File a low priority ticket about a typo on the pricing page.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "typo on pricing page",
+      "priority": "low",
+      "category": "website"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-04",
+    "domain": "support",
+    "language": "en",
+    "intent": "Create a high priority ticket: I cannot log in, my account seems locked.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "cannot log in, account locked",
+      "priority": "high",
+      "category": "account"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-05",
+    "domain": "support",
+    "language": "en",
+    "intent": "Raise a medium priority ticket for slow upload speeds.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "slow upload speeds",
+      "priority": "medium",
+      "category": "network"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-06",
+    "domain": "support",
+    "language": "en",
+    "intent": "Open a low priority ticket to request a refund of the shipping fee.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "refund of shipping fee",
+      "priority": "low",
+      "category": "billing"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-07",
+    "domain": "support",
+    "language": "en",
+    "intent": "Open a ticket for the thing we discussed on the phone.",
+    "expected_tool": "create_ticket",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "subject is not recoverable from the message"
+  },
+  {
+    "id": "sup-08",
+    "domain": "support",
+    "language": "en",
+    "intent": "Log a high priority ticket: the production database is down.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "production database is down",
+      "priority": "high",
+      "category": "other"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-09",
+    "domain": "support",
+    "language": "en",
+    "intent": "Create a medium priority account ticket about updating my email address.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "update email address",
+      "priority": "medium",
+      "category": "account"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-10",
+    "domain": "support",
+    "language": "en",
+    "intent": "File a ticket about the mobile app crashing on launch, it is urgent.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "mobile app crashing on launch",
+      "priority": "high",
+      "category": "other"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "urgent maps to high, which is an inference"
+  },
+  {
+    "id": "cal-01",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Schedule a 30 minute meeting with Anna on 12 March 2027 at 10:00 titled sprint review.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "sprint review",
+      "date": "2027-03-12",
+      "time": "10:00",
+      "duration_minutes": 30,
+      "attendee": "Anna"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-02",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Book a 45 minute call with Li Wei on 2027-04-02 at 14:30, budget planning.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "budget planning",
+      "date": "2027-04-02",
+      "time": "14:30",
+      "duration_minutes": 45,
+      "attendee": "Li Wei"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-03",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Set up a 60 minute meeting titled design sync on 5 May 2027 at 09:15.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "design sync",
+      "date": "2027-05-05",
+      "time": "09:15",
+      "duration_minutes": 60
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-04",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Schedule a 15 minute standup for tomorrow at 09:00.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 3,
+    "review_status": "pending",
+    "notes": "relative date with no clock available"
+  },
+  {
+    "id": "cal-05",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Book a 90 minute workshop on 2027-06-20 at 11:00 titled onboarding.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "onboarding",
+      "date": "2027-06-20",
+      "time": "11:00",
+      "duration_minutes": 90
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-06",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Schedule a 30 minute meeting with Chen on 3 July 2027 at 16:00 about vendor pricing.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "vendor pricing",
+      "date": "2027-07-03",
+      "time": "16:00",
+      "duration_minutes": 30,
+      "attendee": "Chen"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-07",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Schedule a meeting with the team.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no time, no title, no attendee"
+  },
+  {
+    "id": "cal-08",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Arrange a 20 minute catch up on 2027-08-14 at 08:45 titled weekly sync.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "weekly sync",
+      "date": "2027-08-14",
+      "time": "08:45",
+      "duration_minutes": 20
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-09",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Book a 120 minute planning session on 9 September 2027 at 13:00.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "planning session",
+      "date": "2027-09-09",
+      "time": "13:00",
+      "duration_minutes": 120
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-10",
+    "domain": "calendar",
+    "language": "en",
+    "intent": "Schedule a 30 minute one to one with Fatima on 2027-10-01 at 15:30 titled career check in.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "career check in",
+      "date": "2027-10-01",
+      "time": "15:30",
+      "duration_minutes": 30,
+      "attendee": "Fatima"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  }
+]

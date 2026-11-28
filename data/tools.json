@@ -1,0 +1,133 @@
+[
+  {
+    "name": "book_flight",
+    "description": "Book a flight for one or more passengers.",
+    "parameters": {
+      "destination": {
+        "type": "string",
+        "description": "City name in English"
+      },
+      "date": {
+        "type": "string",
+        "description": "Departure date, ISO 8601"
+      },
+      "passengers": {
+        "type": "integer",
+        "description": "Number of adults"
+      },
+      "direct_only": {
+        "type": "boolean",
+        "description": "True if stopovers are not acceptable"
+      }
+    },
+    "strict_fields": [
+      "destination",
+      "date",
+      "passengers",
+      "direct_only"
+    ]
+  },
+  {
+    "name": "transfer_money",
+    "description": "Move money to a bank account.",
+    "parameters": {
+      "account": {
+        "type": "string",
+        "description": "Destination account number"
+      },
+      "amount": {
+        "type": "number",
+        "description": "Amount in major units"
+      },
+      "currency": {
+        "type": "string",
+        "description": "ISO 4217 code"
+      }
+    },
+    "strict_fields": [
+      "account",
+      "amount",
+      "currency"
+    ]
+  },
+  {
+    "name": "check_balance",
+    "description": "Report the balance of one account.",
+    "parameters": {
+      "account": {
+        "type": "string",
+        "description": "Account nickname or number"
+      }
+    },
+    "strict_fields": [
+      "account"
+    ]
+  },
+  {
+    "name": "create_ticket",
+    "description": "Open a support ticket.",
+    "parameters": {
+      "subject": {
+        "type": "string",
+        "description": "One-line summary of the problem"
+      },
+      "priority": {
+        "type": "string",
+        "enum": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "billing",
+          "network",
+          "account",
+          "website",
+          "other"
+        ]
+      }
+    },
+    "strict_fields": [
+      "priority",
+      "category"
+    ],
+    "fuzzy_fields": [
+      "subject"
+    ]
+  },
+  {
+    "name": "schedule_meeting",
+    "description": "Create a calendar event.",
+    "parameters": {
+      "title": {
+        "type": "string"
+      },
+      "date": {
+        "type": "string",
+        "description": "Meeting date, ISO 8601"
+      },
+      "time": {
+        "type": "string",
+        "description": "24 hour local time, HH:MM"
+      },
+      "duration_minutes": {
+        "type": "integer"
+      },
+      "attendee": {
+        "type": "string"
+      }
+    },
+    "strict_fields": [
+      "date",
+      "time",
+      "duration_minutes",
+      "attendee"
+    ],
+    "fuzzy_fields": [
+      "title"
+    ]
+  }
+]

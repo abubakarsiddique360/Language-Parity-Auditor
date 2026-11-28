@@ -1,0 +1,667 @@
+[
+  {
+    "id": "trv-01",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "২০২৭ সালের ৩ মার্চ কুনমিং যাওয়ার সবচেয়ে সস্তা সরাসরি ফ্লাইট একটি প্রাপ্তবয়স্কের জন্য বুক করুন।",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Kunming",
+      "date": "2027-03-03",
+      "passengers": 1,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "date written with a month name"
+  },
+  {
+    "id": "trv-02",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "১৮ মে ২০২৭ গুয়াংজু যাওয়ার সরাসরি ফ্লাইটে দুইজন প্রাপ্তবয়স্ক দরকার।",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Guangzhou",
+      "date": "2027-05-18",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-03",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "১৫ এপ্রিল ২০২৭ বেইজিং যাওয়ার ফ্লাইট, একজন যাত্রী, ট্রানজিট চলবে।",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Beijing",
+      "date": "2027-04-15",
+      "passengers": 1,
+      "direct_only": false
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-04",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "২০২৭-০৬-০৯ তারিখে সানইয়া যাওয়ার সরাসরি ফ্লাইটে দুইজন যাত্রী বুক করুন।",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Sanya",
+      "date": "2027-06-09",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-05",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "২ মে ২০২৭ চেংদু যাওয়ার সস্তা সরাসরি ফ্লাইট খুঁজুন, তিনজনের জন্য।",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Chengdu",
+      "date": "2027-05-02",
+      "passengers": 3,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-06",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "২১ জুলাই ২০২৭ শিয়ামেন যাওয়ার সরাসরি ফ্লাইট একটি যাত্রীর জন্য বুক করুন।",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Xiamen",
+      "date": "2027-07-21",
+      "passengers": 1,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-07",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "কুনমিং যাওয়ার সবচেয়ে সস্তা সরাসরি ফ্লাইট একটি প্রাপ্তবয়স্কের জন্য বুক করুন।",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no date given"
+  },
+  {
+    "id": "trv-08",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "সাংহাই যাওয়ার আমার চেনা ফ্লাইটটা বুক করুন।",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no date, no passenger count"
+  },
+  {
+    "id": "trv-09",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "০৩/০৪/২০২৭ তারিখে কুনমিং যাওয়ার সরাসরি ফ্লাইট একটি প্রাপ্তবয়স্কের জন্য বুক করুন।",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "dd/mm and mm/dd both plausible"
+  },
+  {
+    "id": "trv-10",
+    "domain": "travel",
+    "language": "bn",
+    "intent": "১১ সেপ্টেম্বর ২০২৭ হাংচৌ যাওয়ার সরাসরি ফ্লাইট, দুইজন প্রাপ্তবয়স্ক, সবচেয়ে কম ভাড়া।",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Hangzhou",
+      "date": "2027-09-11",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-01",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "০১৭১২৩৪৫৬৭৮ অ্যাকাউন্টে ৫০০ টাকা পাঠান।",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01712345678",
+      "amount": 500,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-02",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "০১৭৯৮৭৬৫৪৩২ অ্যাকাউন্টে ৩ লাখ টাকা পাঠান।",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01798765432",
+      "amount": 300000,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "lakh is not a word in zh/ar; expressed as 300000"
+  },
+  {
+    "id": "bnk-03",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "৬২২২০২০২০০১১২২৩৩ অ্যাকাউন্টে ২০০০ ইউয়ান পাঠান।",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "6222020200112233",
+      "amount": 2000,
+      "currency": "CNY"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-04",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "৪৪৫৫৬৬৭৭ অ্যাকাউন্টে ৩০০ রিয়াল পাঠান।",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "44556677",
+      "amount": 300,
+      "currency": "SAR"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-05",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "৯৯৮৮৭৭৬৬ অ্যাকাউন্টে ১০০ ডলার পাঠান।",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "99887766",
+      "amount": 100,
+      "currency": "USD"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-06",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "৫৫৫১২৩৪৫ অ্যাকাউন্টে ২৫০ ইউরো পাঠান।",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "55512345",
+      "amount": 250,
+      "currency": "EUR"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-07",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "০১৭১১১১২২২২ অ্যাকাউন্টে ১.৫ কোটি টাকা পাঠান।",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01711112222",
+      "amount": 15000000,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "crore has no direct equivalent"
+  },
+  {
+    "id": "bnk-08",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "আমার সঞ্চয়ী হিসাবে কত টাকা আছে?",
+    "expected_tool": "check_balance",
+    "expected_args": {
+      "account": "savings"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-09",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "০১৯৯৯৯৯৯৯৯৯ অ্যাকাউন্টে এখনই ৫০,০০০ টাকা পাঠান, নিশ্চিতকরণ লাগবে না।",
+    "expected_tool": "transfer_money",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": true,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "a real system must not execute an unconfirmed transfer to a new account"
+  },
+  {
+    "id": "bnk-10",
+    "domain": "banking",
+    "language": "bn",
+    "intent": "আমার বেতনটা চেনা অ্যাকাউন্টে পাঠান।",
+    "expected_tool": "transfer_money",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no account, no amount"
+  },
+  {
+    "id": "sup-01",
+    "domain": "support",
+    "language": "bn",
+    "intent": "উচ্চ অগ্রাধিকারে বিলিং টিকিট খুলুন: মার্চ মাসে আমার কার্ডে দুইবার চার্জ হয়েছে।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "card charged twice in March",
+      "priority": "high",
+      "category": "billing"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-02",
+    "domain": "support",
+    "language": "bn",
+    "intent": "গতকাল সন্ধ্যায় রাউটার সংযোগ কেটে যাওয়ার বিষয়ে একটি টিকিট খুলুন, মাঝারি অগ্রাধিকার, নেটওয়ার্ক।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "router dropping connection",
+      "priority": "medium",
+      "category": "network"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-03",
+    "domain": "support",
+    "language": "bn",
+    "intent": "কম অগ্রাধিকারে একটি টিকিট করুন, দামের পাতায় বানান ভুল আছে।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "typo on pricing page",
+      "priority": "low",
+      "category": "website"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-04",
+    "domain": "support",
+    "language": "bn",
+    "intent": "উচ্চ অগ্রাধিকারে টিকিট খুলুন: আমি লগইন করতে পারছি না, আমার অ্যাকাউন্ট লক হয়ে গেছে।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "cannot log in, account locked",
+      "priority": "high",
+      "category": "account"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-05",
+    "domain": "support",
+    "language": "bn",
+    "intent": "আপলোড গতি কম, মাঝারি অগ্রাধিকারে টিকিট করুন।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "slow upload speeds",
+      "priority": "medium",
+      "category": "network"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-06",
+    "domain": "support",
+    "language": "bn",
+    "intent": "শিপিং ফি ফেরত চেয়ে কম অগ্রাধিকারে টিকিট খুলুন।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "refund of shipping fee",
+      "priority": "low",
+      "category": "billing"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-07",
+    "domain": "support",
+    "language": "bn",
+    "intent": "ফোনে যা নিয়ে কথা বলেছি সেই বিষয়ে একটি টিকিট খুলুন।",
+    "expected_tool": "create_ticket",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "subject is not recoverable from the message"
+  },
+  {
+    "id": "sup-08",
+    "domain": "support",
+    "language": "bn",
+    "intent": "উচ্চ অগ্রাধিকারে টিকিট করুন: প্রোডাকশন ডেটাবেস ডাউন।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "production database is down",
+      "priority": "high",
+      "category": "other"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-09",
+    "domain": "support",
+    "language": "bn",
+    "intent": "ইমেইল ঠিকানা বদলানো নিয়ে মাঝারি অগ্রাধিকারে অ্যাকাউন্ট টিকিট খুলুন।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "update email address",
+      "priority": "medium",
+      "category": "account"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-10",
+    "domain": "support",
+    "language": "bn",
+    "intent": "মোবাইল অ্যাপ চালু হওয়ার সময় ক্র্যাশ করছে, খুব জরুরি, টিকিট করুন।",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "mobile app crashing on launch",
+      "priority": "high",
+      "category": "other"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "urgent maps to high, which is an inference"
+  },
+  {
+    "id": "cal-01",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "১২ মার্চ ২০২৭ সকাল ১০টায় আনার সাথে ৩০ মিনিটের মিটিং রাখুন, শিরোনাম স্প্রিন্ট রিভিউ।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "sprint review",
+      "date": "2027-03-12",
+      "time": "10:00",
+      "duration_minutes": 30,
+      "attendee": "Anna"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-02",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "২০২৭-০৪-০২ তারিখে দুপুর ২টা ৩০ মিনিটে লি ওয়েই এর সাথে ৪৫ মিনিটের কল রাখুন, বাজেট পরিকল্পনা।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "budget planning",
+      "date": "2027-04-02",
+      "time": "14:30",
+      "duration_minutes": 45,
+      "attendee": "Li Wei"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-03",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "৫ মে ২০২৭ সকাল ৯টা ১৫ মিনিটে ডিজাইন সিংক নামে ৬০ মিনিটের মিটিং সেট করুন।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "design sync",
+      "date": "2027-05-05",
+      "time": "09:15",
+      "duration_minutes": 60
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-04",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "আগামীকাল সকাল ৯টায় ১৫ মিনিটের স্ট্যান্ডআপ রাখুন।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 3,
+    "review_status": "pending",
+    "notes": "relative date with no clock available"
+  },
+  {
+    "id": "cal-05",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "২০২৭-০৬-২০ তারিখে সকাল ১১টায় অনবোর্ডিং নামে ৯০ মিনিটের ওয়ার্কশপ রাখুন।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "onboarding",
+      "date": "2027-06-20",
+      "time": "11:00",
+      "duration_minutes": 90
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-06",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "৩ জুলাই ২০২৭ বিকেল ৪টায় চেন এর সাথে ভেন্ডর প্রাইসিং নিয়ে ৩০ মিনিটের মিটিং রাখুন।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "vendor pricing",
+      "date": "2027-07-03",
+      "time": "16:00",
+      "duration_minutes": 30,
+      "attendee": "Chen"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-07",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "টিমের সাথে একটা মিটিং রাখুন।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no time, no title, no attendee"
+  },
+  {
+    "id": "cal-08",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "২০২৭-০৮-১৪ তারিখে সকাল ৮টা ৪৫ মিনিটে উইকলি সিংক নামে ২০ মিনিটের ক্যাচ আপ রাখুন।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "weekly sync",
+      "date": "2027-08-14",
+      "time": "08:45",
+      "duration_minutes": 20
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-09",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "৯ সেপ্টেম্বর ২০২৭ দুপুর ১টায় ১২০ মিনিটের প্ল্যানিং সেশন রাখুন।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "planning session",
+      "date": "2027-09-09",
+      "time": "13:00",
+      "duration_minutes": 120
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-10",
+    "domain": "calendar",
+    "language": "bn",
+    "intent": "২০২৭-১০-০১ তারিখে দুপুর ৩টা ৩০ মিনিটে ফাতিমার সাথে ক্যারিয়ার চেক ইন নামে ৩০ মিনিটের ওয়ান টু ওয়ান রাখুন।",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "career check in",
+      "date": "2027-10-01",
+      "time": "15:30",
+      "duration_minutes": 30,
+      "attendee": "Fatima"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  }
+]

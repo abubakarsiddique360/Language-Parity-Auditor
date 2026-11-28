@@ -1,0 +1,19 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "cells": 200,
+  "generations": 4000,
+  "seconds": 944.8294506669044,
+  "generations_per_second": 4.233568287358823,
+  "peak_vram_mb": 3836.1806640625,
+  "batch": 20,
+  "samples_per_cell": 20,
+  "max_new_tokens": 160,
+  "compact_schema": false,
+  "conditions": [
+    "en",
+    "bn",
+    "zh",
+    "ar",
+    "bn-en"
+  ]
+}

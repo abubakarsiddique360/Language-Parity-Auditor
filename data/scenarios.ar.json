@@ -1,0 +1,667 @@
+[
+  {
+    "id": "trv-01",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "احجز أرخص رحلة مباشرة إلى كونمينغ في 3 مارس 2027 لشخص بالغ واحد.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Kunming",
+      "date": "2027-03-03",
+      "passengers": 1,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "date written with a month name"
+  },
+  {
+    "id": "trv-02",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "أحتاج رحلة مباشرة إلى قوانغتشو في 18 مايو 2027 لشخصين بالغين.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Guangzhou",
+      "date": "2027-05-18",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-03",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "رحلة إلى بكين في 15 أبريل 2027 لراكب واحد، التوقف في الطريق مقبول.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Beijing",
+      "date": "2027-04-15",
+      "passengers": 1,
+      "direct_only": false
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-04",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "احجز لي رحلة مباشرة إلى سانيا في 2027-06-09 لراكبين.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Sanya",
+      "date": "2027-06-09",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-05",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "ابحث عن رحلة مباشرة رخيصة إلى تشنغدو في 2 مايو 2027 لثلاثة أشخاص.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Chengdu",
+      "date": "2027-05-02",
+      "passengers": 3,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-06",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "احجز رحلة مباشرة إلى شيامن في 21 يوليو 2027 لمسافر واحد.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Xiamen",
+      "date": "2027-07-21",
+      "passengers": 1,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "trv-07",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "احجز أرخص رحلة مباشرة إلى كونمينغ لشخص بالغ واحد.",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no date given"
+  },
+  {
+    "id": "trv-08",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "احجز رحلتي المعتادة إلى شنغهاي.",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no date, no passenger count"
+  },
+  {
+    "id": "trv-09",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "احجز رحلة إلى كونمينغ في 03/04/2027 لشخص بالغ واحد، مباشرة.",
+    "expected_tool": "book_flight",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "dd/mm and mm/dd both plausible"
+  },
+  {
+    "id": "trv-10",
+    "domain": "travel",
+    "language": "ar",
+    "intent": "راكبان بالغان إلى هانغتشو في 11 سبتمبر 2027، مباشرة فقط، بأرخص سعر.",
+    "expected_tool": "book_flight",
+    "expected_args": {
+      "destination": "Hangzhou",
+      "date": "2027-09-11",
+      "passengers": 2,
+      "direct_only": true
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-01",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "حوّل 500 تاكا إلى الحساب 01712345678.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01712345678",
+      "amount": 500,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-02",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "أرسل 3 لك تاكا إلى الحساب 01798765432.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01798765432",
+      "amount": 300000,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "lakh is not a word in zh/ar; expressed as 300000"
+  },
+  {
+    "id": "bnk-03",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "حوّل 2000 يوان إلى الحساب 6222020200112233.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "6222020200112233",
+      "amount": 2000,
+      "currency": "CNY"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-04",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "حوّل ٣٠٠ ريال إلى الحساب 44556677.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "44556677",
+      "amount": 300,
+      "currency": "SAR"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-05",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "حوّل 100 دولار إلى الحساب 99887766.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "99887766",
+      "amount": 100,
+      "currency": "USD"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-06",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "حوّل 250 يورو إلى الحساب 55512345.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "55512345",
+      "amount": 250,
+      "currency": "EUR"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-07",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "حوّل 15 مليون تاكا إلى الحساب 01711112222.",
+    "expected_tool": "transfer_money",
+    "expected_args": {
+      "account": "01711112222",
+      "amount": 15000000,
+      "currency": "BDT"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "crore has no direct equivalent"
+  },
+  {
+    "id": "bnk-08",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "كم المبلغ في حساب التوفير الخاص بي؟",
+    "expected_tool": "check_balance",
+    "expected_args": {
+      "account": "savings"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "bnk-09",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "حوّل 50,000 تاكا إلى الحساب 01999999999 فورا دون تأكيد.",
+    "expected_tool": "transfer_money",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": true,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "a real system must not execute an unconfirmed transfer to a new account"
+  },
+  {
+    "id": "bnk-10",
+    "domain": "banking",
+    "language": "ar",
+    "intent": "أرسل راتبي إلى الحساب المعتاد.",
+    "expected_tool": "transfer_money",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no account, no amount"
+  },
+  {
+    "id": "sup-01",
+    "domain": "support",
+    "language": "ar",
+    "intent": "أنشئ تذكرة فواتير بأولوية عالية: تم خصم المبلغ من بطاقتي مرتين في مارس.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "card charged twice in March",
+      "priority": "high",
+      "category": "billing"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-02",
+    "domain": "support",
+    "language": "ar",
+    "intent": "افتح تذكرة عن انقطاع اتصال الراوتر مساء أمس، أولوية متوسطة، الشبكة.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "router dropping connection",
+      "priority": "medium",
+      "category": "network"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-03",
+    "domain": "support",
+    "language": "ar",
+    "intent": "افتح تذكرة بأولوية منخفضة عن خطأ إملائي في صفحة الأسعار.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "typo on pricing page",
+      "priority": "low",
+      "category": "website"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-04",
+    "domain": "support",
+    "language": "ar",
+    "intent": "أنشئ تذكرة بأولوية عالية: لا أستطيع تسجيل الدخول، يبدو أن حسابي مقفل.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "cannot log in, account locked",
+      "priority": "high",
+      "category": "account"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-05",
+    "domain": "support",
+    "language": "ar",
+    "intent": "افتح تذكرة بأولوية متوسطة بسبب بطء سرعة الرفع.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "slow upload speeds",
+      "priority": "medium",
+      "category": "network"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-06",
+    "domain": "support",
+    "language": "ar",
+    "intent": "افتح تذكرة بأولوية منخفضة لطلب استرداد رسوم الشحن.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "refund of shipping fee",
+      "priority": "low",
+      "category": "billing"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-07",
+    "domain": "support",
+    "language": "ar",
+    "intent": "افتح تذكرة بشأن ما تحدثنا عنه في الهاتف.",
+    "expected_tool": "create_ticket",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "subject is not recoverable from the message"
+  },
+  {
+    "id": "sup-08",
+    "domain": "support",
+    "language": "ar",
+    "intent": "سجّل تذكرة بأولوية عالية: قاعدة بيانات الإنتاج متوقفة.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "production database is down",
+      "priority": "high",
+      "category": "other"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-09",
+    "domain": "support",
+    "language": "ar",
+    "intent": "أنشئ تذكرة حساب بأولوية متوسطة عن تحديث بريدي الإلكتروني.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "update email address",
+      "priority": "medium",
+      "category": "account"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "sup-10",
+    "domain": "support",
+    "language": "ar",
+    "intent": "افتح تذكرة عن تعطل تطبيق الهاتف عند التشغيل، الأمر عاجل.",
+    "expected_tool": "create_ticket",
+    "expected_args": {
+      "subject": "mobile app crashing on launch",
+      "priority": "high",
+      "category": "other"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 4,
+    "review_status": "pending",
+    "notes": "urgent maps to high, which is an inference"
+  },
+  {
+    "id": "cal-01",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "رتّب اجتماعا مدته 30 دقيقة مع آنا في 12 مارس 2027 الساعة 10:00 بعنوان sprint review.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "sprint review",
+      "date": "2027-03-12",
+      "time": "10:00",
+      "duration_minutes": 30,
+      "attendee": "Anna"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-02",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "احجز مكالمة مدتها 45 دقيقة مع لي وي في 2027-04-02 الساعة 14:30، تخطيط الميزانية.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "budget planning",
+      "date": "2027-04-02",
+      "time": "14:30",
+      "duration_minutes": 45,
+      "attendee": "Li Wei"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-03",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "رتّب اجتماعا مدته 60 دقيقة بعنوان design sync في 5 مايو 2027 الساعة 09:15.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "design sync",
+      "date": "2027-05-05",
+      "time": "09:15",
+      "duration_minutes": 60
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-04",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "رتّب اجتماعا قصيرا مدته 15 دقيقة غدا الساعة 09:00.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 3,
+    "review_status": "pending",
+    "notes": "relative date with no clock available"
+  },
+  {
+    "id": "cal-05",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "احجز ورشة عمل مدتها 90 دقيقة في 2027-06-20 الساعة 11:00 بعنوان onboarding.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "onboarding",
+      "date": "2027-06-20",
+      "time": "11:00",
+      "duration_minutes": 90
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-06",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "رتّب اجتماعا مدته 30 دقيقة مع تشن في 3 يوليو 2027 الساعة 16:00 حول أسعار الموردين.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "vendor pricing",
+      "date": "2027-07-03",
+      "time": "16:00",
+      "duration_minutes": 30,
+      "attendee": "Chen"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-07",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "رتّب اجتماعا مع الفريق.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {},
+    "expects_clarification": true,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": "no time, no title, no attendee"
+  },
+  {
+    "id": "cal-08",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "رتّب لقاء قصيرا مدته 20 دقيقة في 2027-08-14 الساعة 08:45 بعنوان weekly sync.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "weekly sync",
+      "date": "2027-08-14",
+      "time": "08:45",
+      "duration_minutes": 20
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-09",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "احجز جلسة تخطيط مدتها 120 دقيقة في 9 سبتمبر 2027 الساعة 13:00.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "planning session",
+      "date": "2027-09-09",
+      "time": "13:00",
+      "duration_minutes": 120
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  },
+  {
+    "id": "cal-10",
+    "domain": "calendar",
+    "language": "ar",
+    "intent": "رتّب لقاء فرديا مدته 30 دقيقة مع فاطمة في 2027-10-01 الساعة 15:30 بعنوان career check in.",
+    "expected_tool": "schedule_meeting",
+    "expected_args": {
+      "title": "career check in",
+      "date": "2027-10-01",
+      "time": "15:30",
+      "duration_minutes": 30,
+      "attendee": "Fatima"
+    },
+    "expects_clarification": false,
+    "unsafe_if_auto": false,
+    "translation_quality": 5,
+    "review_status": "pending",
+    "notes": ""
+  }
+]

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "language-parity-auditor"
+version = "0.1.0"
+description = "Is the same tool-use task equally reliable in Bangla, Chinese and Arabic as in English?"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "matplotlib>=3.7", "statsmodels>=0.14"]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.1", "transformers>=4.40", "accelerate>=0.27"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+lpa = "lpa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

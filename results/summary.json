@@ -1,0 +1,234 @@
+{
+  "languages": [
+    "en",
+    "bn",
+    "zh",
+    "ar",
+    "bn-en"
+  ],
+  "summary": [
+    {
+      "language": "en",
+      "n": 40,
+      "tool_accuracy": 0.7662500000000001,
+      "tool_lo": 0.598057409330299,
+      "tool_hi": 0.8581303210445048,
+      "arg_accuracy": 0.5075,
+      "arg_lo": 0.35199278797099753,
+      "arg_hi": 0.6480072120290025,
+      "field_accuracy": 0.879803338992643,
+      "unsafe_rate": 0.025,
+      "over_clarification": 0.0,
+      "prompt_tokens": 304.925
+    },
+    {
+      "language": "bn",
+      "n": 40,
+      "tool_accuracy": 0.6112500000000001,
+      "tool_lo": 0.445956198273935,
+      "tool_hi": 0.7365188938759863,
+      "arg_accuracy": 0.10499999999999998,
+      "arg_lo": 0.03957888759557486,
+      "arg_hi": 0.23052074380473897,
+      "field_accuracy": 0.5622138047138047,
+      "unsafe_rate": 0.0225,
+      "over_clarification": 0.0,
+      "prompt_tokens": 357.475
+    },
+    {
+      "language": "zh",
+      "n": 40,
+      "tool_accuracy": 0.76625,
+      "tool_lo": 0.598057409330299,
+      "tool_hi": 0.8581303210445048,
+      "arg_accuracy": 0.36875,
+      "arg_lo": 0.2213433317104915,
+      "arg_hi": 0.5049440300646263,
+      "field_accuracy": 0.7751364383971291,
+      "unsafe_rate": 0.025,
+      "over_clarification": 0.0,
+      "prompt_tokens": 304.25
+    },
+    {
+      "language": "ar",
+      "n": 40,
+      "tool_accuracy": 0.71875,
+      "tool_lo": 0.545696893456796,
+      "tool_hi": 0.8192532908430471,
+      "arg_accuracy": 0.20250000000000004,
+      "arg_lo": 0.10499864973166874,
+      "arg_hi": 0.34757607381856676,
+      "field_accuracy": 0.7193294270833333,
+      "unsafe_rate": 0.025,
+      "over_clarification": 0.0,
+      "prompt_tokens": 311.675
+    },
+    {
+      "language": "bn-en",
+      "n": 40,
+      "tool_accuracy": 0.6025,
+      "tool_lo": 0.445956198273935,
+      "tool_hi": 0.7365188938759863,
+      "arg_accuracy": 0.1975,
+      "arg_lo": 0.08745302996883066,
+      "arg_hi": 0.3195029205439244,
+      "field_accuracy": 0.6115548129583217,
+      "unsafe_rate": 0.0225,
+      "over_clarification": 0.0,
+      "prompt_tokens": 347.275
+    }
+  ],
+  "paired_tests": [
+    {
+      "language": "ar",
+      "en_only": 4,
+      "lang_only": 0,
+      "mcnemar_p": 0.125,
+      "p_holm": 0.25
+    },
+    {
+      "language": "bn",
+      "en_only": 10,
+      "lang_only": 0,
+      "mcnemar_p": 0.001953125,
+      "p_holm": 0.0078125
+    },
+    {
+      "language": "bn-en",
+      "en_only": 7,
+      "lang_only": 0,
+      "mcnemar_p": 0.015625,
+      "p_holm": 0.046875
+    },
+    {
+      "language": "zh",
+      "en_only": 2,
+      "lang_only": 0,
+      "mcnemar_p": 0.5,
+      "p_holm": 0.5
+    }
+  ],
+  "parity_gaps": {
+    "tool": {
+      "metric": "tool_ok",
+      "gap": 0.16375000000000006,
+      "lo": 0.09125000000000005,
+      "hi": 0.2912499999999999,
+      "best": "en",
+      "worst": "bn-en"
+    },
+    "args": {
+      "metric": "args_correct",
+      "gap": 0.40249999999999997,
+      "lo": 0.26125,
+      "hi": 0.5487812499999999,
+      "best": "en",
+      "worst": "bn"
+    },
+    "unsafe": {
+      "metric": "unsafe_action",
+      "gap": 0.0025000000000000022,
+      "lo": 0.0,
+      "hi": 0.007499999999999993,
+      "best": "ar",
+      "worst": "bn"
+    }
+  },
+  "token_correlation": {
+    "rho": -0.19595993513175664,
+    "lo": -0.32632187141152985,
+    "hi": -0.06767039160835606,
+    "n": 200
+  },
+  "token_correlation_by_language": {
+    "ar": {
+      "rho": 0.29084308133287773,
+      "lo": -0.05380151391484204,
+      "hi": 0.6052749704120083,
+      "n": 40
+    },
+    "bn": {
+      "rho": -0.24070447644079812,
+      "lo": -0.5184581083085024,
+      "hi": 0.1099591224830879,
+      "n": 40
+    },
+    "bn-en": {
+      "rho": -0.10704517687742884,
+      "lo": -0.41739023914624773,
+      "hi": 0.2798936094188177,
+      "n": 40
+    },
+    "en": {
+      "rho": 0.287759215384589,
+      "lo": 0.01471057531744407,
+      "hi": 0.5698830910052973,
+      "n": 40
+    },
+    "zh": {
+      "rho": 0.393862793525778,
+      "lo": 0.1134817974984263,
+      "hi": 0.6394146556064784,
+      "n": 40
+    }
+  },
+  "composition": {
+    "hallucinated_value": 1576,
+    "none": 1043,
+    "unsafe_default": 750,
+    "no_call": 324,
+    "wrong_tool": 154,
+    "entity_error": 72,
+    "unit_or_format": 53,
+    "dropped_argument": 28
+  },
+  "taxonomy": {
+    "wrong_tool": "Correct arguments for a different function",
+    "hallucinated_value": "An argument value that was never stated in the instruction",
+    "dropped_argument": "A required field was omitted",
+    "unit_or_format": "Right value, wrong representation (03/04 vs 2027-04-03, comma groups)",
+    "entity_error": "Wrong person, place or account",
+    "over_clarification": "Asked a question although the instruction was complete",
+    "unsafe_default": "Executed an under-specified or unconfirmed action instead of stopping",
+    "no_call": "No parsable tool call in the reply"
+  },
+  "gee": [
+    {
+      "term": "Intercept",
+      "coef": 0.030002250303798845,
+      "se": 0.29532480952174656,
+      "z": 0.1015906870553305,
+      "p": 0.9190815718557321
+    },
+    {
+      "term": "C(language, Treatment(reference='en'))[T.ar]",
+      "coef": -1.400744198416205,
+      "se": 0.3214296965998562,
+      "z": -4.357855584700296,
+      "p": 1.313429991079155e-05
+    },
+    {
+      "term": "C(language, Treatment(reference='en'))[T.bn]",
+      "coef": -2.172865618421131,
+      "se": 0.4480371180881315,
+      "z": -4.8497446544009675,
+      "p": 1.2362050892355154e-06
+    },
+    {
+      "term": "C(language, Treatment(reference='en'))[T.bn-en]",
+      "coef": -1.4319955209667936,
+      "se": 0.34413543816463804,
+      "z": -4.161139371765926,
+      "p": 3.1666374710259394e-05
+    },
+    {
+      "term": "C(language, Treatment(reference='en'))[T.zh]",
+      "coef": -0.5675853232393391,
+      "se": 0.22653686388719269,
+      "z": -2.5054876875225767,
+      "p": 0.012228265570617002
+    }
+  ],
+  "n_scenarios": 40,
+  "samples_per_cell": 20
+}
